@@ -1,4 +1,3 @@
-```html
 <div align="center">
   <h1>Gayatri Dekhane</h1>
   <p><b>AI Agent & Systems Engineer | Building Autonomous AI Systems</b></p>
@@ -27,7 +26,9 @@
 <h3 align="center">🛠️ Tech Stack</h3>
 
 <p align="center">
+
 <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,postgres,mysql,docker,aws,linux,git,github,vscode&theme=dark" />
+
 </p>
 
 <p align="center">
@@ -35,10 +36,12 @@
 </p>
 
 <p align="center">
+
 <img src="https://img.shields.io/badge/Autonomous_Agents-6C63FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Multi--Agent_Systems-9B8AFF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/LLMs_&_MCP-8A2BE2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/AI_Observability_&_Evals-5D6DFF?style=for-the-badge"/>
+
 </p>
 
 ---
@@ -93,13 +96,15 @@ AI Snake agent trained using Deep Reinforcement Learning and Dueling DQN.
 
 <p align="center">
 
-🏆 IIT Bombay National Entrepreneurship Challenge (NEC '24) – Top 20 (2024)<br>
-🥇 Industrial Hackathon Winner – Sanjivani University (2025)<br>
-📄 Research Paper Published – IJRAR, <i>Sahayak AI</i> (2025)<br>
-🔬 Patent Filed – Solar EV Charging Station with App Control (2025)<br>
-🌟 E-Cell IIT Bombay – Campus Ambassador (2025–26)<br>
-⚡ IIT Bombay Techfest – Campus Ambassador (2025–26)<br>
-🎤 Research Paper Presented – SIESM International Conference (2026)<br>
+
+
+🏆 IIT Bombay National Entrepreneurship Challenge (NEC '24) – Top 20 (2024)  
+🥇 Industrial Hackathon Winner – Sanjivani University (2025)  
+📄 Research Paper Published – IJRAR, *Sahayak AI* (2025)  
+🔬 Patent Filed – Solar EV Charging Station with App Control (2025)  
+🌟 E-Cell IIT Bombay – Campus Ambassador (2025–26)  
+⚡ IIT Bombay Techfest – Campus Ambassador (2025–26)  
+🎤 Research Paper Presented – SIESM International Conference (2026)  
 🏅 Google Student Ambassador (2026)
 
 </p>
@@ -119,14 +124,10 @@ AI Snake agent trained using Deep Reinforcement Learning and Dueling DQN.
 
 ---
 
-<h3 align="center">📈 Real GitHub Contribution Activity</h3>
+<h3 align="center">🐍 Contribution Graph</h3>
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=gayatri333-ctrl&bg_color=0d1117&color=ffffff&line=6C63FF&point=9B8AFF&area=true&area_color=6C63FF&hide_border=true&custom_title=Gayatri's%20GitHub%20Contribution%20Graph"
-    alt="Real GitHub Contribution Activity Graph"
-    width="100%"
-  />
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </p>
 
 ---
@@ -154,4 +155,4 @@ AI Snake agent trained using Deep Reinforcement Learning and Dueling DQN.
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF,9B8AFF&height=100&section=footer"/>
 </p>
-```
+

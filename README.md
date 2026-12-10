@@ -111,24 +111,17 @@ AI Snake agent trained using Deep Reinforcement Learning and Dueling DQN.
 
 ---
 
-<h3 align="center">📊 GitHub Stats</h3>
+
+## 🔥 My GitHub Activity
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=gayatri333-ctrl&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gayatri333-ctrl&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-streak-stats.demolab.com?user=gayatri333-ctrl&theme=tokyonight&hide_border=true" width="49%" />
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=gayatri333-ctrl&theme=tokyonight&hide_border=true" width="70%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gayatri333-ctrl&theme=github-compact&hide_border=true" width="100%" />
 </p>
 
----
-
-<h3 align="center">🐍 Contribution Graph</h3>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</p>
 
 ---
 

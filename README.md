@@ -32,71 +32,61 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LLMs-6C63FF?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/MCP-222222?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/LLMs-6C63FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Function_Calling-6C63FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Multi--Agent_Systems-8A2BE2?style=for-the-badge"/>
+</p>
+
+<p align="center">
+  <b>🧠 RAG & Knowledge Systems</b>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Advanced_RAG-8A2BE2?style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <b>🧠 AI & Machine Learning Engineering</b>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SHAP-4B8BBE?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Deep_Learning-9B59B6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Vector_Databases-4051B5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Embeddings-00897B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
 </p>
 
 <p align="center">
-  <b>⚙️ Backend Engineering & Systems</b>
+  <b>⚙️ Backend & AI Systems Engineering</b>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Function_Calling-6C63FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Multi--Agent_Systems-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI_Evaluation-7952B3?style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <b>📊 Data Engineering & Databases</b>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Async_Processing-6C63FF?style=for-the-badge"/>
 </p>
 
 <p align="center">
-  <b>☁️ Cloud, DevOps & Infrastructure</b>
+  <b>🛡️ AI Evaluation, Safety & Observability</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LLM_Evaluation-7952B3?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI_Guardrails-0077B5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Prompt_Engineering-6C63FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SHAP-4B8BBE?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LIME-228B22?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Monitoring_&_Tracing-008B8B?style=for-the-badge"/>
+</p>
+
+<p align="center">
+  <b>☁️ Infrastructure & Deployment</b>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
-
-<p align="center">
-  <b>🔐 Trustworthy AI & Responsible AI</b>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SHAP-6A5ACD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LIME-228B22?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI_Safety-0077B5?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI_Monitoring-008B8B?style=for-the-badge"/>
 </p>
 
 ---

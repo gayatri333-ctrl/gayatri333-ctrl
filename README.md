@@ -91,52 +91,6 @@
 
 ---
 
-<h3 align="center">🚀 Featured Projects</h3>
-
-<table>
-<tr>
-<td width="50%">
-
-### 🧠 Sahayak AI
-AI-powered teaching assistant designed to support teachers in multi-grade classrooms.
-
-**Tech:** Python, OCR, FAISS, AI
-
-</td>
-
-<td width="50%">
-
-### 🏙️ CivicMind AI
-AI-powered smart governance system for classifying, prioritizing and managing civic complaints.
-
-**Tech:** React, Node.js, MongoDB, Gemini AI
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🇮🇳 ExploreIndia
-Interactive platform to explore Indian states, destinations, culture and events.
-
-**Tech:** Next.js, Supabase
-
-</td>
-
-<td width="50%">
-
-### 🐍 NeuroSnake AI
-AI Snake agent trained using Deep Reinforcement Learning and Dueling DQN.
-
-**Tech:** Python, PyTorch, Pygame
-
-</td>
-</tr>
-</table>
-
----
-
 <h3 align="center">🏆 Achievements</h3>
 
 <p align="center">

@@ -1,3 +1,4 @@
+
 <div align="center">
   <h1>Gayatri Dekhane</h1>
   <p><b>AI Agent & Systems Engineer | Building Autonomous AI Systems</b></p>
@@ -23,25 +24,79 @@
 
 ---
 
-<h3 align="center">🛠️ Tech Stack</h3>
+<h3 align="center">⚡ Tech Stack</h3>
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,postgres,mysql,docker,aws,linux,git,github,vscode&theme=dark" />
-
+  <b>🤖 Agentic AI & LLM Engineering</b>
 </p>
 
 <p align="center">
-  <code>Python</code> ➔ <code>FastAPI</code> ➔ <code>LLMs</code> ➔ <code>Tool Calling</code> ➔ <code>LangGraph</code> ➔ <code>Advanced RAG</code> ➔ <code>MCP</code> ➔ <code>PostgreSQL</code> ➔ <code>Docker</code> ➔ <code>Cloud</code> ➔ <code>AI Evals & Observability</code>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MCP-222222?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/LLMs-6C63FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Advanced_RAG-8A2BE2?style=for-the-badge"/>
 </p>
 
 <p align="center">
+  <b>🧠 AI & Machine Learning Engineering</b>
+</p>
 
-<img src="https://img.shields.io/badge/Autonomous_Agents-6C63FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Multi--Agent_Systems-9B8AFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs_&_MCP-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Observability_&_Evals-5D6DFF?style=for-the-badge"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SHAP-4B8BBE?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-9B59B6?style=for-the-badge"/>
+</p>
 
+<p align="center">
+  <b>⚙️ Backend Engineering & Systems</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Function_Calling-6C63FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Multi--Agent_Systems-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI_Evaluation-7952B3?style=for-the-badge"/>
+</p>
+
+<p align="center">
+  <b>📊 Data Engineering & Databases</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
+</p>
+
+<p align="center">
+  <b>☁️ Cloud, DevOps & Infrastructure</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+<p align="center">
+  <b>🔐 Trustworthy AI & Responsible AI</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SHAP-6A5ACD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LIME-228B22?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI_Safety-0077B5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI_Monitoring-008B8B?style=for-the-badge"/>
 </p>
 
 ---
@@ -96,8 +151,6 @@ AI Snake agent trained using Deep Reinforcement Learning and Dueling DQN.
 
 <p align="center">
 
-
-
 🏆 IIT Bombay National Entrepreneurship Challenge (NEC '24) – Top 20 (2024)  
 🥇 Industrial Hackathon Winner – Sanjivani University (2025)  
 📄 Research Paper Published – IJRAR, *Sahayak AI* (2025)  
@@ -110,8 +163,6 @@ AI Snake agent trained using Deep Reinforcement Learning and Dueling DQN.
 </p>
 
 ---
-
-
 
 <h3 align="center">🔥 My GitHub Activity</h3>
 
@@ -137,7 +188,6 @@ AI Snake agent trained using Deep Reinforcement Learning and Dueling DQN.
   </a>
 </p>
 
-
 ---
 
 <h3 align="center">🌐 Connect With Me</h3>
@@ -148,19 +198,4 @@ AI Snake agent trained using Deep Reinforcement Learning and Dueling DQN.
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://github.com/gayatri333-ctrl">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
-</a>
-
 </p>
-
----
-
-<p align="center">
-<i>"Dream big. Build consistently. Let your work speak."</i>
-</p>
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF,9B8AFF&height=100&section=footer"/>
-</p>
-
